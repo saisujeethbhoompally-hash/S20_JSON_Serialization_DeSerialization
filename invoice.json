@@ -1,0 +1,9 @@
+{
+	"invoiceID": "INVOICE-01",
+	"invoiceType": "Purchase",
+	"cust": {
+		"firstName": "First",
+		"lastName": "Last",
+		"phoneNumber": 123456789
+	}
+}
